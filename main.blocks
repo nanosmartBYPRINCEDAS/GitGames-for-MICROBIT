@@ -1,0 +1,11 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable id="1-9G#`SAE_R@s-%]|]xo">gameActive</variable><variable id="=T7/ZX7fx|rfeCvG^p=V">score</variable><variable id="k}pQ,z-g;^)oYbx/].`|">obstacleX</variable><variable id="PTzmM8m3V=D]SUWBcG9-">obstacleY</variable><variable id="D)uOV!W2bd)h03|3FJb8">playerY</variable><variable id="#BbYkyA7=Nlmw[@Ca@bo">currentMode</variable><variable id="EG?]K$}XWy:${8xGJZkU">degrees</variable><variable id="=kAK?PlV|$}2Tv81%k_6">lightVal</variable><variable id="aY%4ZRv}~vBb6?fmDvN4">stepCount</variable></variables><comment id="jZGnW,`sP)a%tZ*1t~V|" x="2176" y="745" w="420" h="120">
+==========================================
+</comment><comment id=";}^7T?c@oAt~b@k5ta;;" x="2641" y="745" w="480" h="120">
+MICRO:BIT MULTI-TOOL &amp; GAME SUITE (V1/V2 COMPATIBLE)
+</comment><comment id="ZKwvts_6CuVf:Rgui-.z" x="20" y="2090" w="420" h="120">
+==========================================
+</comment><comment id="Pqd*Nu~3l8P,X5!w*B5a" x="485" y="2090" w="460" h="120">
+--- Global Variables &amp; State Configuration ---
+</comment><comment id="zm`gv.?TWp=xSd=3)fLc" x="990" y="2090" w="460" h="120">
+0: Menu, 1: Game, 2: Compass, 3: Light Monitor
+</comment></xml>
